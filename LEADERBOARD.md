@@ -1,22 +1,22 @@
 # ☀️ Liga de Pronóstico Solar Colombia — Leaderboard
 
-_Actualizado: 2026-12-03 09:01 (hora Colombia) · Métrica: MAE en horas de sol (06–18 h) · Skill = 1 − MAE/MAE_persistencia (positivo = le ganas a la persistencia)_
+_Actualizado: 2026-12-05 14:40 (hora Colombia) · Métrica: MAE en horas de sol (06–18 h) · Skill = 1 − MAE/MAE_persistencia (positivo = le ganas a la persistencia)_
 
 ## 🏆 Liga oficial (predicciones hechas ANTES de conocer el dato real)
 
 | # | Modelo | Autor | Días | MAE (MWh) | nMAE | Skill vs persistencia |
 |---|---|---|---|---|---|---|
-| 🥇 | SolarNet-Cuantiles (q50) | profe (reto 6) | 54 | 193.9 | 12.8% | +17.5% |
-| 🥈 | SolarNet-Nubes | profe (reto 2) | 54 | 197.6 | 13.1% | +14.8% |
-| 🥉 | SolarNet-Ensamble×5 | profe (reto 5) | 54 | 199.2 | 13.2% | +14.5% |
-| 4 | SolarNet-GRU | profe | 54 | 202.8 | 13.4% | +13.5% |
-| 5 | Rowan-SolarHybrid | rowanvrock96 | 53 | 205.6 | 13.5% | +13.1% |
-| 6 | SolarNet-Ponderada | profe (reto 3) | 54 | 206.8 | 13.7% | +10.6% |
-| 7 | SolarNet-CNN | profe (reto 4) | 54 | 209.6 | 13.9% | +10.0% |
-| 8 | SolarNet-Transformer | profe (reto 4) | 54 | 209.7 | 13.9% | +8.1% |
-| 9 | Persistencia × radiación | profe | 54 | 223.7 | 14.8% | +12.7% |
+| 🥇 | SolarNet-Cuantiles (q50) | profe (reto 6) | 54 | 194.0 | 12.8% | +17.3% |
+| 🥈 | SolarNet-Nubes | profe (reto 2) | 54 | 197.8 | 13.1% | +14.6% |
+| 🥉 | SolarNet-Ensamble×5 | profe (reto 5) | 54 | 199.3 | 13.2% | +14.4% |
+| 4 | SolarNet-GRU | profe | 54 | 203.0 | 13.4% | +13.4% |
+| 5 | Rowan-SolarHybrid | rowanvrock96 | 53 | 205.6 | 13.5% | +13.0% |
+| 6 | SolarNet-Ponderada | profe (reto 3) | 54 | 206.9 | 13.7% | +10.4% |
+| 7 | SolarNet-CNN | profe (reto 4) | 54 | 209.8 | 13.9% | +9.8% |
+| 8 | SolarNet-Transformer | profe (reto 4) | 54 | 209.9 | 13.9% | +7.9% |
+| 9 | Persistencia × radiación | profe | 54 | 223.8 | 14.8% | +12.6% |
 | 10 | Persistencia 3 días | profe (reto 1) | 54 | 259.7 | 17.2% | +4.3% |
-| 11 | Persistencia | profe | 54 | 298.5 | 19.7% | — |
+| 11 | Persistencia | profe | 54 | 298.4 | 19.7% | — |
 
 ![último día](resultados/ultimo_dia.png)
 
