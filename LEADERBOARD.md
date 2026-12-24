@@ -1,15 +1,15 @@
 # ☀️ Liga de Pronóstico Solar Colombia — Leaderboard
 
-_Actualizado: 2026-12-23 13:47 (hora Colombia) · Métrica: MAE en horas de sol (06–18 h) · Skill = 1 − MAE/MAE_persistencia (positivo = le ganas a la persistencia)_
+_Actualizado: 2026-12-24 13:26 (hora Colombia) · Métrica: MAE en horas de sol (06–18 h) · Skill = 1 − MAE/MAE_persistencia (positivo = le ganas a la persistencia)_
 
 ## 🏆 Liga oficial (predicciones hechas ANTES de conocer el dato real)
 
 | # | Modelo | Autor | Días | MAE (MWh) | nMAE | Skill vs persistencia |
 |---|---|---|---|---|---|---|
-| 🥇 | SolarNet-GRU | profe | 44 | 229.1 | 14.6% | +13.7% |
-| 🥈 | Modelo LauraTamayo | LauraTamayo12 | 44 | 256.6 | 16.4% | +3.2% |
-| 🥉 | Persistencia × radiación | profe | 44 | 256.7 | 16.4% | +12.8% |
-| 4 | Persistencia | profe | 44 | 327.6 | 20.9% | — |
+| 🥇 | SolarNet-GRU | profe | 45 | 228.1 | 14.6% | +13.6% |
+| 🥈 | Modelo LauraTamayo | LauraTamayo12 | 45 | 252.3 | 16.1% | +4.7% |
+| 🥉 | Persistencia × radiación | profe | 45 | 254.2 | 16.2% | +13.2% |
+| 4 | Persistencia | profe | 45 | 324.8 | 20.7% | — |
 
 ![último día](resultados/ultimo_dia.png)
 
