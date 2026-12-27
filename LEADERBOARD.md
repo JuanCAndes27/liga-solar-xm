@@ -1,21 +1,21 @@
 # ☀️ Liga de Pronóstico Solar Colombia — Leaderboard
 
-_Actualizado: 2026-12-26 12:11 (hora Colombia) · Métrica: MAE en horas de sol (06–18 h) · Skill = 1 − MAE/MAE_persistencia (positivo = le ganas a la persistencia)_
+_Actualizado: 2026-12-27 12:40 (hora Colombia) · Métrica: MAE en horas de sol (06–18 h) · Skill = 1 − MAE/MAE_persistencia (positivo = le ganas a la persistencia)_
 
 ## 🏆 Liga oficial (predicciones hechas ANTES de conocer el dato real)
 
 | # | Modelo | Autor | Días | MAE (MWh) | nMAE | Skill vs persistencia |
 |---|---|---|---|---|---|---|
-| 🥇 | SolarNet-Cuantiles (q50) | profe (reto 6) | 70 | 192.2 | 12.3% | +18.4% |
-| 🥈 | SolarNet-Nubes | profe (reto 2) | 70 | 202.3 | 13.0% | +14.0% |
-| 🥉 | SolarNet-Ensamble×5 | profe (reto 5) | 70 | 203.4 | 13.1% | +15.5% |
-| 4 | SolarNet-GRU | profe | 70 | 206.0 | 13.2% | +12.7% |
-| 5 | SolarNet-Ponderada | profe (reto 3) | 70 | 207.1 | 13.3% | +14.2% |
-| 6 | SolarNet-CNN | profe (reto 4) | 70 | 208.9 | 13.4% | +8.3% |
-| 7 | SolarNet-Transformer | profe (reto 4) | 70 | 212.0 | 13.6% | +10.6% |
-| 8 | Persistencia × radiación | profe | 70 | 221.5 | 14.2% | +18.7% |
-| 9 | Persistencia 3 días | profe (reto 1) | 70 | 265.4 | 17.0% | +5.2% |
-| 10 | Persistencia | profe | 70 | 317.5 | 20.4% | — |
+| 🥇 | SolarNet-Cuantiles (q50) | profe (reto 6) | 71 | 190.7 | 12.2% | +18.5% |
+| 🥈 | SolarNet-Nubes | profe (reto 2) | 71 | 200.7 | 12.9% | +14.2% |
+| 🥉 | SolarNet-Ensamble×5 | profe (reto 5) | 71 | 201.8 | 12.9% | +15.6% |
+| 4 | SolarNet-GRU | profe | 71 | 204.1 | 13.1% | +13.1% |
+| 5 | SolarNet-Ponderada | profe (reto 3) | 71 | 205.6 | 13.2% | +14.3% |
+| 6 | SolarNet-CNN | profe (reto 4) | 71 | 207.1 | 13.3% | +8.6% |
+| 7 | SolarNet-Transformer | profe (reto 4) | 71 | 210.6 | 13.5% | +10.6% |
+| 8 | Persistencia × radiación | profe | 71 | 219.7 | 14.1% | +18.8% |
+| 9 | Persistencia 3 días | profe (reto 1) | 71 | 263.6 | 16.9% | +4.9% |
+| 10 | Persistencia | profe | 71 | 314.8 | 20.2% | — |
 
 ![último día](resultados/ultimo_dia.png)
 
