@@ -1,22 +1,22 @@
 # ☀️ Liga de Pronóstico Solar Colombia — Leaderboard
 
-_Actualizado: 2026-12-29 14:19 (hora Colombia) · Métrica: MAE en horas de sol (06–18 h) · Skill = 1 − MAE/MAE_persistencia (positivo = le ganas a la persistencia)_
+_Actualizado: 2026-12-30 18:41 (hora Colombia) · Métrica: MAE en horas de sol (06–18 h) · Skill = 1 − MAE/MAE_persistencia (positivo = le ganas a la persistencia)_
 
 ## 🏆 Liga oficial (predicciones hechas ANTES de conocer el dato real)
 
 | # | Modelo | Autor | Días | MAE (MWh) | nMAE | Skill vs persistencia |
 |---|---|---|---|---|---|---|
-| 🥇 | SolarNet-Cuantiles (q50) | profe (reto 6) | 75 | 177.4 | 11.4% | +16.3% |
-| 🥈 | SolarNet-Ensamble×5 | profe (reto 5) | 75 | 179.7 | 11.5% | +16.1% |
-| 🥉 | SolarNet-Nubes | profe (reto 2) | 75 | 181.9 | 11.7% | +14.1% |
-| 4 | SolarNet-GRU | profe | 75 | 186.3 | 12.0% | +13.4% |
-| 5 | SolarNet-Ponderada | profe (reto 3) | 75 | 186.5 | 12.0% | +12.9% |
-| 6 | SolarNet-Transformer | profe (reto 4) | 75 | 191.3 | 12.3% | +8.7% |
-| 7 | Rowan-SolarHybrid | rowanvrock96 | 74 | 193.2 | 12.4% | +8.9% |
-| 8 | SolarNet-CNN | profe (reto 4) | 75 | 193.4 | 12.4% | +9.0% |
-| 9 | Persistencia × radiación | profe | 75 | 199.8 | 12.8% | +14.1% |
-| 10 | Persistencia 3 días | profe (reto 1) | 75 | 237.0 | 15.2% | +2.3% |
-| 11 | Persistencia | profe | 75 | 267.6 | 17.2% | — |
+| 🥇 | SolarNet-Cuantiles (q50) | profe (reto 6) | 76 | 176.3 | 11.4% | +16.2% |
+| 🥈 | SolarNet-Ensamble×5 | profe (reto 5) | 76 | 179.0 | 11.5% | +15.7% |
+| 🥉 | SolarNet-Nubes | profe (reto 2) | 76 | 181.4 | 11.7% | +13.6% |
+| 4 | SolarNet-GRU | profe | 76 | 185.1 | 11.9% | +13.3% |
+| 5 | SolarNet-Ponderada | profe (reto 3) | 76 | 185.7 | 12.0% | +12.5% |
+| 6 | SolarNet-Transformer | profe (reto 4) | 76 | 189.8 | 12.2% | +8.7% |
+| 7 | Rowan-SolarHybrid | rowanvrock96 | 75 | 192.1 | 12.3% | +8.7% |
+| 8 | SolarNet-CNN | profe (reto 4) | 76 | 193.0 | 12.4% | +8.4% |
+| 9 | Persistencia × radiación | profe | 76 | 198.4 | 12.8% | +14.4% |
+| 10 | Persistencia 3 días | profe (reto 1) | 76 | 235.1 | 15.1% | +2.6% |
+| 11 | Persistencia | profe | 76 | 265.9 | 17.1% | — |
 
 ![último día](resultados/ultimo_dia.png)
 
@@ -26,16 +26,16 @@ _Ojo: en el backtest el 'pronóstico' de clima es casi el clima observado → re
 
 | # | Modelo | Autor | Días | MAE (MWh) | nMAE | Skill vs persistencia |
 |---|---|---|---|---|---|---|
-| 🥇 | SolarNet-GRU | profe | 14 | 170.5 | 11.8% | +34.8% |
-| 🥈 | Rowan-SolarHybrid | rowanvrock96 | 14 | 171.9 | 11.9% | +33.3% |
-| 🥉 | SolarNet-Cuantiles (q50) | profe (reto 6) | 14 | 183.4 | 12.7% | +32.3% |
-| 4 | SolarNet-Nubes | profe (reto 2) | 14 | 187.6 | 13.0% | +30.5% |
-| 5 | SolarNet-Ensamble×5 | profe (reto 5) | 14 | 193.9 | 13.4% | +27.6% |
-| 6 | SolarNet-CNN | profe (reto 4) | 14 | 195.3 | 13.5% | +30.9% |
-| 7 | SolarNet-Transformer | profe (reto 4) | 14 | 196.6 | 13.6% | +26.5% |
-| 8 | SolarNet-Ponderada | profe (reto 3) | 14 | 212.7 | 14.7% | +23.6% |
-| 9 | Persistencia × radiación | profe | 14 | 244.9 | 17.0% | +13.4% |
-| 10 | Persistencia 3 días | profe (reto 1) | 14 | 298.9 | 20.7% | +10.6% |
-| 11 | Persistencia | profe | 14 | 334.9 | 23.2% | — |
+| 🥇 | SolarNet-GRU | profe | 14 | 170.1 | 11.8% | +35.0% |
+| 🥈 | Rowan-SolarHybrid | rowanvrock96 | 14 | 172.1 | 11.9% | +33.4% |
+| 🥉 | SolarNet-Cuantiles (q50) | profe (reto 6) | 14 | 182.9 | 12.7% | +32.6% |
+| 4 | SolarNet-Nubes | profe (reto 2) | 14 | 187.0 | 13.0% | +30.7% |
+| 5 | SolarNet-Ensamble×5 | profe (reto 5) | 14 | 193.4 | 13.4% | +27.8% |
+| 6 | SolarNet-CNN | profe (reto 4) | 14 | 194.6 | 13.5% | +31.2% |
+| 7 | SolarNet-Transformer | profe (reto 4) | 14 | 196.4 | 13.6% | +26.6% |
+| 8 | SolarNet-Ponderada | profe (reto 3) | 14 | 212.1 | 14.7% | +23.9% |
+| 9 | Persistencia × radiación | profe | 14 | 244.8 | 17.0% | +13.5% |
+| 10 | Persistencia 3 días | profe (reto 1) | 14 | 299.3 | 20.7% | +10.6% |
+| 11 | Persistencia | profe | 14 | 335.6 | 23.3% | — |
 
 ![backtest](resultados/backtest.png)
